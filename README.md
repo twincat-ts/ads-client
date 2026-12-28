@@ -1,3 +1,7 @@
+> **This is a fork of [jisotalo/ads-client](https://github.com/jisotalo/ads-client)**, published as `@twincat-ts/ads-client` for [twincat-ts](https://github.com/twincat-ts). It adds one thing: the [`transport` setting](#setup-6---custom-transport), which is offered upstream. If you don't need that setting, use the original. All credit for the library goes to its author, Jussi Isotalo.
+>
+> In the examples below, import from `@twincat-ts/ads-client` instead of `ads-client`.
+
 # ads-client
 
 [![npm version](https://img.shields.io/npm/v/ads-client)](https://www.npmjs.org/package/ads-client) 

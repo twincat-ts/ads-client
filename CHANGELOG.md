@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.2.1] - fork `@twincat-ts/ads-client`
+### Added
+- New setting `transport`
+  - Carries the AMS/TCP packets over something else than a TCP socket, for example ADS-over-MQTT
+
 ## [2.2.0] - 27.12.2025
 ### Added
 - Added caching of built data types to improve performance

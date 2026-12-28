@@ -1,14 +1,15 @@
 {
-  "name": "ads-client",
-  "version": "2.2.0",
-  "description": "Beckhoff TwinCAT ADS client library for Node.js (unofficial). Connect to a Beckhoff TwinCAT automation system using the ADS protocol from a Node.js app.",
+  "name": "@twincat-ts/ads-client",
+  "version": "2.2.1",
+  "description": "Fork of ads-client, the unofficial Beckhoff TwinCAT ADS client library for Node.js, with a setting for custom transports such as ADS-over-MQTT.",
   "main": "./dist/ads-client.js",
   "scripts": {
     "test-tc3": "jest --runInBand TC3/ads-client.test.js",
     "test-tc2": "jest --runInBand TC2/ads-client.test.js",
     "build": "tsc",
     "watch": "tsc -w",
-    "create-docs": "npx typedoc"
+    "create-docs": "npx typedoc",
+    "prepare": "tsc"
   },
   "keywords": [
     "ads",
@@ -28,13 +29,13 @@
   ],
   "author": "Jussi Isotalo <j.isotalo91@gmail.com> (https://github.com/jisotalo)",
   "license": "MIT",
-  "homepage": "https://github.com/jisotalo/ads-client/",
+  "homepage": "https://github.com/twincat-ts/ads-client#readme",
   "bugs": {
-    "url": "https://github.com/jisotalo/ads-client/issues"
+    "url": "https://github.com/twincat-ts/ads-client/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/jisotalo/ads-client.git"
+    "url": "git+https://github.com/twincat-ts/ads-client.git"
   },
   "dependencies": {
     "debug": "^4.4.3",
@@ -55,5 +56,8 @@
     "CHANGELOG.md",
     "README.md"
   ],
-  "types": "./dist/ads-client.d.ts"
+  "types": "./dist/ads-client.d.ts",
+  "publishConfig": {
+    "access": "public"
+  }
 }
